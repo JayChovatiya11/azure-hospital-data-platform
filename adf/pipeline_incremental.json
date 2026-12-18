@@ -1,0 +1,1 @@
+{"name":"pl_hospital_incremental","properties":{"activities":[{"name":"LookupWatermark","type":"Lookup"},{"name":"CopyToBronze","type":"Copy"},{"name":"UpdateWatermark","type":"StoredProcedure"}]}}
